@@ -8,3 +8,4 @@ edition = "2021"
 panoptic_stealth_routing = { path = "../panoptic_stealth_routing" }
 # Les mathématiques pures (nécessaires pour manipuler les clés ici)
 curve25519-dalek = { version = "4.1", default-features = false }
+panoptic_abi = { path = "../panoptic_abi" }
