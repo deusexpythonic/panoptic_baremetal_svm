@@ -1,4 +1,10 @@
 [package]
 name = "panoptic_baremetal_svm"
-version = "0.0.0"
+version = "0.1.0"
 edition = "2021"
+
+[dependencies]
+# L'imporatation de notre monolithe local L'Ombre
+panoptic_stealth_routing = { path = "../panoptic_stealth_routing" }
+# Les mathématiques pures (nécessaires pour manipuler les clés ici)
+curve25519-dalek = { version = "4.1", default-features = false }
