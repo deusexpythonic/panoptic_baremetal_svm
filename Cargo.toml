@@ -1,0 +1,4 @@
+[package]
+name = "panoptic_baremetal_svm"
+version = "0.0.0"
+edition = "2021"
